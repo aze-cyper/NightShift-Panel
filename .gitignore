@@ -1,0 +1,27 @@
+# Only project files belong in this repository.
+*.exe
+*.dll
+*.zip
+*.part
+*.pyd
+*.sav
+*.log
+*.ini
+*.pak
+*.ucas
+*.utoc
+*.bin
+*.pdb
+*.user
+*.suo
+.vs/
+__pycache__/
+.venv/
+panel/testlib/
+panel/profile.txt
+panel/check.txt
+panel/check-*/
+panel/live.txt
+panel/request.txt*
+/PUKEY GODDESS SHOT TRICK/
+/backup_999/
